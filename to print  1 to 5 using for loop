@@ -1,0 +1,10 @@
+#include<stdio.h>
+#include<conio.h>
+void mian()
+{
+  int i;
+clrscr();
+for(i=1;1<=5;printf("%d",i),i++);
+getch();
+
+}
